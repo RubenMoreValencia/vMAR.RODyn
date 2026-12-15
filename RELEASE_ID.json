@@ -1,0 +1,36 @@
+{
+  "project": "vMAR.RODyn",
+  "software_version": "0.3.0",
+  "release_state": "local-accepted",
+  "api_version": "0.3",
+  "abi": {
+    "soname_major": 0,
+    "revision": 3,
+    "stability": "unstable-0.x"
+  },
+  "mathematical_contract": "H00-H10-revision-1",
+  "source_commit": "6a6b5726232e28654cdd32f9a224e3656a7da365",
+  "source_commit_scope": "local development repository before release metadata and checksum commit",
+  "release_tag": null,
+  "provider_lock": "dependencies/locks/snapshots.lock",
+  "provider_commit_scope": "local snapshots of supplied source files; upstream commits unverified",
+  "acceptance": {
+    "linux_direct": "passed",
+    "cmake_install": "passed",
+    "r_oracles": "passed",
+    "macos": "passed",
+    "ctest": "passed",
+    "sanitizers": "passed"
+  },
+  "remote_publication": "not performed",
+  "base_distribution_commit": "4dd59722506f35041fe0ce04ba47c53f47d3ca4f",
+  "closure_commit": null,
+  "local_acceptance": {
+    "recorded_at": "2026-12-15T11:17:43.887551-05:00",
+    "platform": "macOS-15.7.9-x86_64-i386-64bit-Mach-O",
+    "architecture": "x86_64",
+    "evidence": "evidence/acceptance-macos",
+    "base_manifest_sha256": "5797daaf7225e4212bd5c71e0fd20832d44828059f02cff9a44e73c60478a662",
+    "scope": "H11 local checks; upstream provider commits remain unverified"
+  }
+}

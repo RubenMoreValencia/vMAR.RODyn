@@ -1,0 +1,20 @@
+Consolidate compiler generated dependencies of target rodyn_vmar_core
+[  9%] Built target rodyn_vmar_core
+Consolidate compiler generated dependencies of target rodyn_vmar_hybrid
+[ 18%] Built target rodyn_vmar_hybrid
+Consolidate compiler generated dependencies of target vmar_rodyn
+[ 36%] Built target vmar_rodyn
+Consolidate compiler generated dependencies of target rodyn_eight_families
+Consolidate compiler generated dependencies of target rodyn_bench_local
+Consolidate compiler generated dependencies of target rodyn_resources_example
+Consolidate compiler generated dependencies of target rodyn_resources_contract
+Consolidate compiler generated dependencies of target rodyn_families_contract
+Consolidate compiler generated dependencies of target rodyn_contract
+Consolidate compiler generated dependencies of target rodyn_example
+[ 45%] Built target rodyn_eight_families
+[ 59%] Built target rodyn_resources_example
+[ 63%] Built target rodyn_bench_local
+[ 72%] Built target rodyn_resources_contract
+[ 81%] Built target rodyn_example
+[ 90%] Built target rodyn_contract
+[100%] Built target rodyn_families_contract

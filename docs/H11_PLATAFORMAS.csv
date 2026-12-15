@@ -1,0 +1,8 @@
+plataforma,control,estado,evidencia
+Linux x86_64,G0 locks locales,PASS,evidence/h11-locks.log
+Linux x86_64,C23 directo y oraculos,PASS,evidence/h11-directo.log
+Linux x86_64,ASan y UBSan H05-H09,PASS,evidence/h11-sanitizers.log
+Linux x86_64,CMake CTest instalacion,PENDIENTE,requiere herramientas
+Linux x86_64,Oraculo R,PENDIENTE,requiere Rscript
+macOS,0.2.0 H04 comunicada por investigador,REPORTADO,conservar registros locales previos
+macOS x86_64,0.3.0 H11,PASS,evidence/acceptance-macos

@@ -1,0 +1,9 @@
+familia,referencia,caso,transformacion,propietario,commit_lock,contrato,recibo,oraculo,resultado,limite
+F1,Formulación,campo exponencial,integración de campo,vMAR,dependencies/locks/snapshots.lock,vmar_rodyn_step,salida CSV rodyn_eight_families,reference/oracle_eight.py,evidence/h11-directo.log,flujo escalar
+F2,Lineal,mezcla 2x2,intercambio de recursos,vMAR,dependencies/locks/snapshots.lock,vmar_rodyn_resource_step,salida CSV rodyn_eight_families,reference/oracle_eight.py,evidence/h11-directo.log,direcciones declaradas
+F3,Secuencial,inventario 3 etapas,política y transición,RODyn,RELEASE_ID.json,rodyn_rollout_run,salida CSV rodyn_eight_families,reference/oracle_eight.py,evidence/h11-directo.log,política dada
+F4,Redes,transferencia 2 nodos,flujo conservativo,vMAR,dependencies/locks/snapshots.lock,rodyn_network_step,salida CSV rodyn_eight_families,reference/oracle_eight.py,evidence/h11-directo.log,red cerrada
+F5,Entera,dos modos,guarda y costo de cambio,RODyn,RELEASE_ID.json,rodyn_mode_decide,salida CSV rodyn_eight_families,reference/oracle_eight.py,evidence/h11-directo.log,selección local
+F6,Convexa,cuadrático,descenso suave,vMAR,dependencies/locks/snapshots.lock,rodyn_smooth_step,salida CSV rodyn_eight_families,reference/oracle_eight.py,evidence/h11-directo.log,caso escalar
+F7,No lineal,doble pozo,flujo y curvatura,vMAR,dependencies/locks/snapshots.lock,rodyn_smooth_step,salida CSV rodyn_eight_families,reference/oracle_eight.py,evidence/h11-directo.log,equilibrio no mínimo
+F8,Incertidumbre,dos escenarios,agregación ponderada,RODyn,RELEASE_ID.json,rodyn_scenario_measure,salida CSV rodyn_eight_families,reference/oracle_eight.py,evidence/h11-directo.log,escenarios provistos

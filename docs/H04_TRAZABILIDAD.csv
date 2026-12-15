@@ -1,0 +1,7 @@
+hito,alcance,implementacion,evidencia,estado
+H04.1,Formulacion y casos,docs/H04_1_FORMULACION.md,tests/test_resources.c,documentado
+H04.2,Recursos y restricciones,include/vmar_rodyn/resources.h,tests/test_resources.c,verificado_directo
+H04.3,Ley dinamica,src/resources.c,evidence/h04-gcc-directo.log,verificado_directo
+H04.4,Umbrales y recibos,src/resources.c,tests/test_resources.c,verificado_directo
+H04.5,Cambio temporal,src/resources.c,reference/oracle_resources.py,verificado_python
+H04.6,Validacion,scripts/validar_cmake.sh,evidence/h04-sanitizers.log,aceptacion_macos_pendiente

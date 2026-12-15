@@ -1,0 +1,6 @@
+dependencies/vMAR.Hybrid/LICENSE: OK
+dependencies/vMAR.Hybrid/include/vmar_hybrid/hybrid.h: OK
+dependencies/vMAR.Hybrid/src/hybrid.c: OK
+dependencies/vMAR/LICENSE: OK
+dependencies/vMAR/include/vmar/vmar.h: OK
+dependencies/vMAR/src/vmar_core.c: OK

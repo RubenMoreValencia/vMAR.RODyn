@@ -1,0 +1,12 @@
+hito,necesidad,contrato,evidencia,estado
+H00,Identidad y procedencia,docs/RODYN-H00.md,docs/INVENTARIO_FUENTES.csv,linea_base_local
+H01,Formalizacion de ocho familias,docs/FORMULACION_MATEMATICA.md,reference/oracle_halfspace.py,especificacion_candidata
+H02,Integracion de campos,vmar_step,dependencies/SHA256SUMS,verificado_directo
+H02,Eventos y reinicio,vmar_hybrid_advance,evidence/gcc-directo.log,verificado_directo
+H02,Adaptadores especializados,docs/RODYN-H02.md,docs/dependencies.lock,pendiente_segun_consumidor
+H03,Contrato nativo,include/vmar_rodyn/rodyn.h,evidence/gcc-directo.log,verificado_directo
+H03,Memoria y errores,tests/test_rodyn.c,evidence/gcc-sanitizers.log,verificado_directo
+H03,Trayectoria y evento,src/rodyn.c,evidence/convergencia-rk4.csv,verificado_oraculo_python
+H03,Consumidor compartido,examples/installed_consumer/main.c,evidence/gcc-shared-consumer.log,verificado_enlace_directo
+H03,Instalacion CMake y macOS,scripts/validar_cmake.sh,build-acceptance/evidence,pendiente
+H03,Oraculo R,reference/run_in_RStudio_RODYN_H03.R,ejecucion_local,pendiente

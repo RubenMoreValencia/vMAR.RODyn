@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.21)
+project(rodyn_installed_consumer LANGUAGES C)
+set(CMAKE_C_STANDARD 23)
+set(CMAKE_C_STANDARD_REQUIRED ON)
+find_package(vMARRODyn 0.3.0 EXACT CONFIG REQUIRED)
+add_executable(rodyn_installed_consumer main.c)
+target_link_libraries(rodyn_installed_consumer PRIVATE vmar::rodyn)

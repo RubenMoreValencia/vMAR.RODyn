@@ -1,0 +1,11 @@
+RODyn contract: 38/38 PASS
+RODyn analytical Python oracle PASS: rows=240 events=1 max_error=5.82e-08 max_violation=0 event_error=2.17e-08
+static x=(2,2) J=10 ascent=8.88e-16 violation=8.88e-16 steps=2400
+changed x=(1,2) J=7 scale=0.666666666667
+exchange x=(1,1,9.44509664372e-16) J=2
+RK4 h=0.5 error=1.47582353e-05
+RK4 h=0.25 error=8.30750509e-07
+RK4 h=0.125 error=4.92811286e-08
+RK4 h=0.0625 error=3.00080882e-09
+RODyn H04 contract: 45/45 PASS
+RODyn H04 Python PASS: rows=320 max_violation=4.44e-15 static_gap=0 final_gap=0

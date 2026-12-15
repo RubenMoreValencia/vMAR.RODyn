@@ -1,0 +1,4 @@
+# Instantaneas de fuentes recibidas. No acreditan un commit Git remoto.
+archive=14-vMAR.zip version=0.2.0-candidato sha256=ce011d743463b76045b1f97fa5e521d48fdcb5b3b21264d4a297741cbf57533b git_commit=unverified
+archive=18-vMAR.Hybrid.zip version=0.1.0-candidato sha256=8518850a58c751d622f3a47c5fee1e6efcccec7b5733677f2f51ddbd8f553443 git_commit=unverified
+files=dependencies/SHA256SUMS

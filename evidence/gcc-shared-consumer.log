@@ -1,0 +1,8 @@
+installed RODyn consumer PASS: x=0.190325
+00000000000021d0 T vmar_rodyn_halfspace_run
+0000000000001820 T vmar_rodyn_halfspace_step
+00000000000017f0 T vmar_rodyn_halfspace_workspace_required
+0000000000002560 T vmar_rodyn_status_string
+00000000000015a0 T vmar_rodyn_step
+0000000000001560 T vmar_rodyn_step_workspace_required
+0000000000002600 T vmar_rodyn_version

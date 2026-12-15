@@ -1,0 +1,2 @@
+smooth n=1 RK4 calls=100000 workspace_doubles=14 cpu_seconds=0.025649 cpu_us_per_call=0.25649
+Dos ejecuciones CSV identicas: PASS

@@ -1,5 +1,14 @@
 # Cambios
 
+## Unreleased · Scientific notebooks
+
+- Se incorporan los cuadernos interactivos RD-ID seleccionados.
+- Se añade el índice de ejecución en Google Colab.
+- Se documentan las interacciones dinámicas.
+- Se incorporan referencias para el análisis científico.
+- Se documenta la generación de informes analíticos.
+- Se mantiene el contrato matemático y la API C23 existentes.
+
 ## 0.3.0 · candidata local · H05–H11
 
 - Se incorporan flujos suaves de primer orden e inerciales, diagnóstico de energía y curvatura direccional.

@@ -6,6 +6,22 @@ A standalone C23 library for scoped examples of eight operations research famili
 
 The library provides resource exchanges, smooth and inertial flows, closed inventory networks, binary mode policies, finite-horizon policy rollouts and weighted scenario diagnostics. Each model has explicit assumptions. Global solutions of general LP, MILP, dynamic or stochastic programs are outside the declared scope.
 
+## Scientific notebooks
+
+The `notebooks/colab/` directory contains interactive
+Python notebooks for Google Colab.
+
+The notebooks explore dynamic operations research cases
+using the vMAR.RODyn API, with mathematical formulations,
+interactive parameters, trajectories, performance indicators
+and analytical reports where available.
+
+See [the notebook index](notebooks/colab/README.md)
+for execution instructions and case descriptions.
+
+Experimental policies implemented in Python remain
+separate from the mathematical capabilities of the C23 library.
+
 ## Local acceptance
 
 Use a C23 compiler, CMake 3.21+, Git, Python 3, Rscript and shasum.

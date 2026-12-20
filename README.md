@@ -21,6 +21,63 @@ Los campos se integran mediante vMAR. H03 conserva el uso de vMAR.Hybrid. Las de
 
 La biblioteca estudia trayectorias. Las direcciones de intercambio, políticas y escenarios son parte del modelo declarado. No se ofrece un solver global para LP, MILP, programación dinámica o estocástica general.
 
+## Cuadernos científicos e interacción dinámica
+
+vMAR.RODyn incorpora una colección de cuadernos científicos
+interactivos desarrollados en Python y Google Colab.
+
+Los cuadernos permiten estudiar la interacción entre decisiones,
+estados, restricciones, perturbaciones y costos mediante modelos
+dinámicos vinculados con la API de vMAR.RODyn.
+
+La colección ofrece ejemplos reproducibles de investigación de
+operaciones dinámica, con aplicaciones económicas, industriales,
+energéticas y agrícolas.
+
+### Características
+
+- Formulación matemática de cada caso.
+- Definiciones de interacción dinámica.
+- Parámetros modificables desde la interfaz.
+- Simulación de trayectorias y decisiones.
+- Visualización de estados, costos e indicadores.
+- Evaluación y discusión de resultados.
+- Generación de informes analíticos en PDF.
+- Exportación de evidencias experimentales, cuando corresponda.
+- Bibliografía científica asociada a los casos.
+- Propuestas de investigación derivadas de los experimentos.
+
+### Ubicación
+
+Los cuadernos se encuentran en `notebooks/colab/`.
+
+Consulte [la guía de cuadernos](notebooks/colab/README.md)
+para conocer las instrucciones de ejecución y los casos disponibles.
+
+### Ejecución en Google Colab
+
+Abra el cuaderno mediante su enlace Colab o cargue el archivo
+`.ipynb` desde Google Colab.
+
+Ejecute las celdas en orden y revise los requisitos declarados.
+La compilación del motor C23 requiere las herramientas indicadas
+en cada cuaderno.
+
+Al finalizar, ajuste los parámetros, analice las gráficas
+y utilice los botones de descarga disponibles.
+
+### Alcance científico
+
+Los cuadernos contienen experimentos delimitados.
+La API proporciona operaciones matemáticas específicas.
+Las políticas, enumeraciones y modelos adicionales pueden estar
+implementados en Python como parte del diseño experimental.
+
+Los resultados dependen de los supuestos y parámetros declarados.
+Los casos sintéticos requieren validación externa antes de
+generalizar sus resultados a sistemas reales.
+
+
 ## Validación local
 
 Requisitos para H11: compilador C23, CMake 3.21 o posterior, Git, Python 3, Rscript y shasum. Desde la raíz del proyecto
